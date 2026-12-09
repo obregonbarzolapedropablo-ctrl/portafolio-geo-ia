@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Obregon | Visibilidad en IA (GEO) y desarrollo</title>
+<meta name="description" content="Portafolio de Pedro Obregon: visibilidad en IA (GEO) para empresas por sectores, automatización y desarrollo con IA.">
+<style>
+  :root { --tinta:#10202b; --suave:#51626f; --fondo:#f6f8f7; --tarjeta:#fff; --acento:#0b7a63; --linea:#dce4e1; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:56px 22px 72px; }
+  h1 { font-size:clamp(2rem, 6vw, 3.1rem); line-height:1.1; margin:0 0 12px; }
+  h2 { font-size:1.4rem; margin:52px 0 16px; }
+  h3 { font-size:1.08rem; margin:0 0 6px; }
+  p { margin:0 0 10px; }
+  .rol { color:var(--acento); font-weight:600; }
+  .entrada { color:var(--suave); max-width:60ch; }
+  article { background:var(--tarjeta); border:1px solid var(--linea); border-radius:10px; padding:22px; margin-bottom:14px; }
+  .etiqueta { font-size:.8rem; color:var(--suave); }
+  code { background:#eaf1ee; border-radius:4px; padding:2px 6px; font-size:.9rem; overflow-wrap:anywhere; }
+  table { width:100%; border-collapse:collapse; background:var(--tarjeta); border:1px solid var(--linea); }
+  th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--linea); font-size:.95rem; }
+  .tabla { overflow-x:auto; }
+</style>
+</head>
+<body>
+<main>
+  <p class="rol">Estudiante de Ingeniería de Sistemas y Ciberseguridad · España</p>
+  <h1>Pedro Obregon</h1>
+  <p class="entrada">Ayudo a pequeñas y medianas empresas a aparecer en las respuestas de la IA y a usarla dentro de sus herramientas. Trabajo en Nova Centrax Consulting y como independiente.</p>
+
+  <h2>Proyectos</h2>
+  <article>
+    <p class="etiqueta">Proyecto de demostración · empresa ficticia · Python</p>
+    <h3>Auditor GEO</h3>
+    <p>Revisa ocho señales de una web: acceso de los rastreadores de IA, título, descripción, encabezados, datos estructurados, preguntas frecuentes, texto y sitemap.</p>
+    <p>En el ejemplo incluido, la web ficticia pasa de 0 a 8 comprobaciones tras los cambios. Mide preparación técnica, no posiciones ni menciones.</p>
+    <code>python auditor-geo/auditor.py auditor-geo/ejemplo/antes</code>
+  </article>
+  <article>
+    <p class="etiqueta">Proyecto de demostración · Python</p>
+    <h3>Asistente de documentos</h3>
+    <p>Busca la respuesta en los textos de una empresa, cita el archivo y avisa cuando no la encuentra. Funciona por búsqueda de texto, sin modelo de lenguaje.</p>
+    <code>python asistente-documentos/asistente.py "¿Cuánto tarda el envío?"</code>
+  </article>
+  <article>
+    <p class="etiqueta">Proyecto de demostración · Python · Ciberseguridad</p>
+    <h3>Revisor de cabeceras de seguridad</h3>
+    <p>Comprueba cinco protecciones básicas de una web con una sola petición. Para sitios propios o con permiso.</p>
+    <code>python revisor-seguridad/cabeceras.py https://tu-web.com</code>
+  </article>
+
+  <h2>GEO por sectores</h2>
+  <p class="entrada">Por dónde empezaría en cada uno.</p>
+  <div class="tabla">
+  <table>
+    <tr><th>Sector</th><th>Qué le pregunta el comprador a la IA</th><th>Primer cambio</th></tr>
+    <tr><td>Software B2B</td><td>«Mejor herramienta para…», «alternativas a…»</td><td>Páginas de comparación y de casos de uso</td></tr>
+    <tr><td>Consultoría y servicios IT</td><td>«Quién me ayuda con…»</td><td>Una página por servicio, con alcance y para quién es</td></tr>
+    <tr><td>Clínicas privadas</td><td>«Dónde tratarme cerca», «cuánto cuesta»</td><td>Tratamientos, zona, precios orientativos y preguntas frecuentes</td></tr>
+    <tr><td>Despachos de abogados</td><td>«Abogado para mi caso en mi ciudad»</td><td>Una página por tipo de caso, firmada por quien lo lleva</td></tr>
+    <tr><td>Inmobiliarias</td><td>«Zonas para comprar», «quién vende mejor aquí»</td><td>Guías de barrio con datos propios</td></tr>
+  </table>
+  </div>
+
+  <h2>Cómo trabajo</h2>
+  <p>Herramientas: Python, JavaScript, Claude Code y Codex. Idiomas: español nativo e inglés intermedio.</p>
+  <p>Para pedir una revisión de tu empresa, escríbeme por LinkedIn.</p>
+</main>
+</body>
+</html>
